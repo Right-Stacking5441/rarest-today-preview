@@ -72,7 +72,7 @@ window.DIVE_TIME={nextNyMidnight:nextNyMidnight};
   if(local){
     try{
       var t=new Date(nextNyMidnight(new Date()));
-      local.textContent="In your time zone the next dive starts at "+t.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"})+".";
+      local.textContent="In your time zone the next dive starts at "+t.toLocaleTimeString("en-GB", {hour:"2-digit",minute:"2-digit",hour12:false})+".";
     }catch(e){}
   }
   var all=d.getElementById("openall");

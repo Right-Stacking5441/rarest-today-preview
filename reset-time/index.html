@@ -30,7 +30,7 @@
 <main id="main"><div class="wrap">
 <h1>When the new Krillion dive comes out</h1>
 
-<div class="prose"><p>A new dive goes up at midnight in New York every day. In the UK that is 05:00 for most of the year, in winter and in summer, and it is the same moment for every player in the world.</p>
+<div class="prose"><p>A new dive goes up at midnight in New York every day. In the UK that is 05:00 for most of the year. It is the same moment for every player in the world.</p>
 <p id="local" class="dateline">In your time zone that is shown here once the page has loaded.</p>
 <p class="dateline"><b id="next">Countdown loads here.</b></p>
 
@@ -108,7 +108,7 @@ window.DIVE_TIME={nextNyMidnight:nextNyMidnight};
   if(local){
     try{
       var t=new Date(nextNyMidnight(new Date()));
-      local.textContent="In your time zone the next dive starts at "+t.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"})+".";
+      local.textContent="In your time zone the next dive starts at "+t.toLocaleTimeString("en-GB", {hour:"2-digit",minute:"2-digit",hour12:false})+".";
     }catch(e){}
   }
   var all=d.getElementById("openall");
