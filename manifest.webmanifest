@@ -1,0 +1,16 @@
+{
+  "name": "Rarest Today",
+  "short_name": "Rarest Today",
+  "description": "Krillion answers and hints",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fcfbf8",
+  "theme_color": "#fcfbf8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
